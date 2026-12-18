@@ -40,4 +40,4 @@ if SLOWO:
     ct = AESGCM(aes_key).encrypt(nonce, f"{SLOWO}\nGniewsko".encode("utf-8"), None)
     enc_key = pub.encrypt(aes_key, oaep)
     Path("odpowiedz.bin").write_bytes(len(enc_key).to_bytes(2, "big") + enc_key + nonce + ct)
-    print("L odpowiedz.bin:", len(enc_key))
+    print("L odpowiedz.bin:", len(enc_key)) 
